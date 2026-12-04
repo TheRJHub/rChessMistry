@@ -1,0 +1,41 @@
+# ---- Java / Spring Boot (backend) ----
+target/
+bin/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# ---- React Native / Expo (frontend) ----
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# ---- IDEs ----
+.metadata/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+credentials.json
+
+# ---- Logs / OS ----
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
