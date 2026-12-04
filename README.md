@@ -62,9 +62,9 @@ npx expo start
 
 ---
 
+<!-- Screenshots: add PNGs to docs/screenshots/, then uncomment this block.
 ## 📸 Screenshots
 
-<!-- Add screenshots to docs/screenshots/ and they will show up here -->
 | Home | Game board | Profile |
 |---|---|---|
 | ![Home](docs/screenshots/home.png) | ![Board](docs/screenshots/board.png) | ![Profile](docs/screenshots/profile.png) |
@@ -74,6 +74,7 @@ npx expo start
 | ![Challenges](docs/screenshots/challenges.png) | ![Leaderboard](docs/screenshots/leaderboard.png) | ![Themes](docs/screenshots/themes.png) |
 
 ---
+-->
 
 ## 🎮 Features
 
